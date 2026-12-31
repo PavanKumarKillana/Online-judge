@@ -41,7 +41,7 @@ app.use(helmet());
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (isAllowedOrigin(origin, process.env.CLIENT_URL)) {
+      if (isAllowedOrigin(origin, process.env.CLIENT_URL, env.NODE_ENV === "development")) {
         callback(null, true);
       } else {
         callback(new Error("Origin not allowed by CORS"));
