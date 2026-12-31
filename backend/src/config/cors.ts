@@ -10,11 +10,15 @@ const DEFAULT_ALLOWED_ORIGINS = new Set([
  */
 export function isAllowedOrigin(
   origin: string | undefined,
-  configuredClientUrl?: string
+  configuredClientUrl?: string,
+  allowLocalDevelopmentOrigins = false
 ): boolean {
   if (!origin) return true;
 
-  const allowedOrigins = new Set(DEFAULT_ALLOWED_ORIGINS);
+  const allowedOrigins = new Set<string>();
+  if (allowLocalDevelopmentOrigins) {
+    DEFAULT_ALLOWED_ORIGINS.forEach((origin) => allowedOrigins.add(origin));
+  }
   if (configuredClientUrl) {
     try {
       allowedOrigins.add(new URL(configuredClientUrl).origin);
