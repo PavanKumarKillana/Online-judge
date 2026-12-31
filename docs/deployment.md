@@ -1,6 +1,6 @@
 # 🚀 AWS Production Deployment Guide — SynapseJudge
 
-This guide provides the complete, production-tested walkthrough for deploying the **SynapseJudge** platform to Amazon Web Services (AWS) using an **AWS EC2 Ubuntu Compute Node**, Docker sandboxing, Nginx reverse proxying, PM2 process management, and PostgreSQL.
+This guide provides a deployment walkthrough for running the **SynapseJudge** platform on Amazon Web Services (AWS) using an **AWS EC2 Ubuntu Compute Node**, Docker sandboxing, Nginx reverse proxying, PM2 process management, and PostgreSQL.
 
 ---
 
