@@ -88,7 +88,7 @@ Online judges execute arbitrary untrusted student code inside isolated Docker co
 #### Option A: Managed AWS RDS PostgreSQL (Recommended for High Traffic)
 1. Go to **AWS RDS** ➔ **Create database** ➔ Select **PostgreSQL 16**.
 2. Template: **Free tier** (or Production `db.t3.micro`).
-3. DB identifier: `synapse-db`, Master username: `postgres`, Master password: `<SECURE_PASSWORD>`.
+3. DB identifier: `synapse-db`, Master username: `postgres`, Master password: `<SECURE_PASSWORD>`. Store the password in a secrets manager or another protected location; do not paste real credentials into Git-tracked files.
 4. In **Connectivity**, attach the same VPC as your EC2 instance and allow inbound port `5432` from your EC2 Security Group.
 5. Your connection string will look like:
    `postgresql://postgres:<SECURE_PASSWORD>@<RDS_ENDPOINT>:5432/online_judge_db?sslmode=require`
