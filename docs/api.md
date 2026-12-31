@@ -7,7 +7,7 @@ This document provides the complete, production-grade technical specification fo
 ## 1. Global Network Layer Standards
 
 - **Base URL (Local):** `http://localhost:5000/api/v1`
-- **Base URL (Production AWS):** `https://api.synapsejudge.com/api/v1`
+- **Base URL (Production):** `https://<YOUR_API_DOMAIN>/api/v1` (replace the placeholder with the API host configured for your deployment).
 - **Default Data Format:** `application/json`
 - **Authentication & Security:** Cryptographically signed JWT tokens issued via `HttpOnly`, `SameSite=Lax`, and `Secure` (in production) cookies, isolating session keys from browser memory extraction and XSS vectors.
 - **WebSocket Gateway:** Real-Time Socket.io 4.8+ engine mounted directly on the HTTP server layer.
