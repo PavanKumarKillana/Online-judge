@@ -15,7 +15,7 @@ SynapseJudge uses separate environment files for the backend and frontend. Start
 
 The backend validates `NODE_ENV`, `PORT`, `DATABASE_URL`, and `JWT_SECRET` during startup. AI functionality also requires a valid `GEMINI_API_KEY`.
 
-CORS accepts requests without an `Origin` header and browser requests from `http://localhost:3000`, `http://127.0.0.1:3000`, or the exact origin configured in `CLIENT_URL`. Set `CLIENT_URL` to the frontend origin only (scheme, host, and optional port); do not include an API path. Other browser origins are rejected.
+CORS accepts requests without an `Origin` header and browser requests from the exact origin configured in `CLIENT_URL`. In development mode only, `http://localhost:3000` and `http://127.0.0.1:3000` are also allowed. Set `CLIENT_URL` to the frontend origin only (scheme, host, and optional port); do not include an API path. Other browser origins are rejected.
 
 ## Frontend: `frontend/.env.local`
 
