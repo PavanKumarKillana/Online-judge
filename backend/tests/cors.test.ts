@@ -7,8 +7,8 @@ test("allows requests without an Origin header", () => {
 });
 
 test("allows the local development origins", () => {
-  assert.equal(isAllowedOrigin("http://localhost:3000"), true);
-  assert.equal(isAllowedOrigin("http://127.0.0.1:3000"), true);
+  assert.equal(isAllowedOrigin("http://localhost:3000", undefined, true), true);
+  assert.equal(isAllowedOrigin("http://127.0.0.1:3000", undefined, true), true);
 });
 
 test("allows only the configured frontend origin", () => {
@@ -22,4 +22,9 @@ test("rejects origins that merely share a configured URL prefix", () => {
 
 test("ignores an invalid configured frontend URL", () => {
   assert.equal(isAllowedOrigin("https://attacker.test", "not-a-url"), false);
+});
+
+
+test("rejects localhost origins outside development mode", () => {
+  assert.equal(isAllowedOrigin("http://localhost:3000", "https://app.example.com", false), false);
 });
