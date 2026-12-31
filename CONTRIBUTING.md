@@ -51,11 +51,11 @@ CLIENT_URL="http://localhost:3000"
 
 Use credentials for your own local PostgreSQL instance. Keep real API keys and passwords out of source control, issue comments, screenshots, and logs.
 
-### 3. Install backend dependencies and prepare the database
+### 3. Install the locked backend dependencies and prepare the database
 
 ```bash
 cd backend
-npm install
+npm ci
 npx prisma db push
 npm run dev
 ```
