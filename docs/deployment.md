@@ -102,7 +102,7 @@ docker run -d \
   -e POSTGRES_USER=postgres \
   -e POSTGRES_PASSWORD=my_strong_password \
   -e POSTGRES_DB=online_judge_db \
-  -p 5432:5432 \
+  -p 127.0.0.1:5432:5432 \
   -v pgdata:/var/lib/postgresql/data \
   postgres:16-alpine
 ```
