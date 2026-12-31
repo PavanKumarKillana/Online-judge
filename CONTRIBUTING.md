@@ -16,7 +16,7 @@ Install the following before starting local development:
 
 - Node.js 20 or newer and npm.
 - PostgreSQL compatible with the version configured for the project.
-- Docker Engine or Docker Desktop with Linux containers enabled. The judge uses Docker to execute submitted programs in isolated containers.
+- Docker Engine or Docker Desktop with Linux containers enabled. The judge uses Docker to execute submitted programs in isolated containers. On Linux, membership in the `docker` group grants root-equivalent control of the host; only grant it to trusted users on a machine you administer.
 - A Google Gemini API key for features that call the AI service.
 
 Check the installed versions:
