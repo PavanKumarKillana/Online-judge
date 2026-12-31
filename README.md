@@ -235,6 +235,8 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - [REST & WebSocket API Reference](docs/api.md)
 - [Environment Configuration](docs/configuration.md)
 - [Local Development Troubleshooting](docs/troubleshooting.md)
+- [Code Execution Security Notes](docs/code-execution-security.md)
+- [Local Verification Checklist](docs/verification.md)
 - [Contributor Guide](CONTRIBUTING.md)
 - [Security Policy](SECURITY.md)
 - [Support Guidelines](SUPPORT.md)
