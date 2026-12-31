@@ -78,6 +78,7 @@ Online judges execute arbitrary untrusted student code inside isolated Docker co
    - **SSH (Port 22):** Restrict the source to your current public IP or a trusted VPN range. Avoid `0.0.0.0/0`; if your IP changes, update the rule when needed.
    - **HTTP (Port 80):** Source: `Anywhere (0.0.0.0/0)`.
    - **HTTPS (Port 443):** Source: `Anywhere (0.0.0.0/0)`.
+   - **PostgreSQL (Port 5432):** Do not expose the database port publicly. Allow inbound traffic only from the application server's security group.
 5. Click **Launch Instance**.
 6. *(Recommended)* Go to **Elastic IPs** in the EC2 sidebar ➔ **Allocate Elastic IP** ➔ Associate it with your instance so its public IP never changes across reboots.
 
