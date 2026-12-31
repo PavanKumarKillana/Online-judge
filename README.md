@@ -222,14 +222,14 @@ npm run dev
 ### 4. Frontend Launch
 ```bash
 cd ../frontend
-npm install
+npm ci
 npm run dev
 ```
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
 
-**Testing note:** The backend package currently has a placeholder `npm test` script; it is not a passing test suite. Use the project-specific verification scripts where applicable and report the checks you actually ran.
+**Testing note:** The backend includes a TypeScript test suite runnable with `cd backend && npm ci && npm test`. See [Backend Test Guide](backend/tests/README.md) and [Local Verification](docs/verification.md). The GitHub Actions workflow also checks backend tests and frontend lint/build; check its latest run before treating a change as verified.
 
 ## 📚 Detailed Documentation Directory
 - [REST & WebSocket API Reference](docs/api.md)
