@@ -7,6 +7,7 @@ import { exec } from "child_process";
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 import { env } from "./config/env";
+import { isAllowedOrigin } from "./config/cors";
 import { errorHandler } from "./middlewares/error.middleware";
 import { prisma } from "./config/db";
 import { AiService } from "./services/ai.service";
@@ -36,20 +37,14 @@ const app = express();
 // Security Headers
 app.use(helmet());
 
-// Dynamic CORS Configuration
-const allowedOrigins = [
-  "http://localhost:3000",
-  "http://127.0.0.1:3000",
-  process.env.CLIENT_URL,
-].filter(Boolean) as string[];
-
+// Dynamic CORS Configuration: allow only known browser origins.
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin || allowedOrigins.includes(origin) || allowedOrigins.some((o) => origin.startsWith(o))) {
+      if (isAllowedOrigin(origin, process.env.CLIENT_URL)) {
         callback(null, true);
       } else {
-        callback(null, true);
+        callback(new Error("Origin not allowed by CORS"));
       }
     },
     credentials: true,
