@@ -214,7 +214,7 @@ Set a valid PostgreSQL `DATABASE_URL`, a long random `JWT_SECRET`, and your Gemi
 ### 3. Database Initialization
 ```bash
 cd backend
-npm install
+npm ci
 npx prisma db push
 npm run dev
 ```
