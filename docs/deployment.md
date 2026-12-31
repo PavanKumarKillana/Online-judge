@@ -93,8 +93,8 @@ Online judges execute arbitrary untrusted student code inside isolated Docker co
 5. Your connection string will look like:
    `postgresql://postgres:<SECURE_PASSWORD>@<RDS_ENDPOINT>:5432/online_judge_db?sslmode=require`
 
-#### Option B: Dockerized PostgreSQL on EC2 (Zero Additional Cost)
-If you do not want to manage a separate RDS instance, you can run PostgreSQL directly on the same EC2 instance using Docker:
+#### Option B: Dockerized PostgreSQL on EC2
+This avoids a separate RDS database charge, but the EC2 instance, storage, backups, and data transfer may still incur AWS costs. For a single-host setup, bind PostgreSQL to loopback so it is not exposed directly to the public network:
 ```bash
 docker run -d \
   --name postgres-synapse \
