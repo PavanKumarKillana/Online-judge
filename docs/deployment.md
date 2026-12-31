@@ -75,7 +75,7 @@ Online judges execute arbitrary untrusted student code inside isolated Docker co
    - **Storage:** Increase root volume from 8GB to **30GB gp3** (to comfortably hold Docker compiler images).
 4. **Network Settings (Security Group):**
    Select **Create Security Group** and allow the following inbound rules:
-   - **SSH (Port 22):** Source: `My IP` (or `0.0.0.0/0` if on dynamic IP).
+   - **SSH (Port 22):** Restrict the source to your current public IP or a trusted VPN range. Avoid `0.0.0.0/0`; if your IP changes, update the rule when needed.
    - **HTTP (Port 80):** Source: `Anywhere (0.0.0.0/0)`.
    - **HTTPS (Port 443):** Source: `Anywhere (0.0.0.0/0)`.
 5. Click **Launch Instance**.
