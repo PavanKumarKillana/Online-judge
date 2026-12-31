@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SynapseJudge Frontend
 
-## Getting Started
+This directory contains the Next.js frontend for SynapseJudge. The application provides the coding workspace, problem catalogue, real-time arena, mock interview experience, and visual algorithm profiler.
 
-First, run the development server:
+## Requirements
+
+- Node.js 20 or newer
+- npm
+- A running SynapseJudge backend and PostgreSQL database for authenticated and data-backed features
+
+## Local development
+
+From the repository root, configure the frontend environment:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cp frontend/.env.example frontend/.env.local
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Review `frontend/.env.local` and set the API and Socket.io URLs for your local backend. Then run:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+cd frontend
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Learn More
+## Available scripts
 
-To learn more about Next.js, take a look at the following resources:
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Next.js development server. |
+| `npm run build` | Create an optimized production build. |
+| `npm start` | Serve the production build. |
+| `npm run lint` | Run ESLint using the project configuration. |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Configuration
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The frontend reads browser-exposed settings from `.env.local`. Variables prefixed with `NEXT_PUBLIC_` are bundled for browser use; never place API keys, passwords, signing secrets, or other confidential values in them.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+See the root [README](../README.md), [contributor guide](../CONTRIBUTING.md), and [deployment guide](../docs/deployment.md) for full-stack setup and deployment instructions.
