@@ -38,13 +38,13 @@ An enterprise-grade, full-stack Competitive Programming, Real-Time 1v1 Multiplay
 
 | Layer | Technology | Purpose & Implementation |
 | :--- | :--- | :--- |
-| **Frontend Framework** | Next.js 14+ (App Router), React 19, TypeScript | Server-Side Rendering (SSR), responsive layout routing, and fluid client state. |
+| **Frontend Framework** | Next.js 16 (App Router), React 19, TypeScript | Server-Side Rendering (SSR), responsive layout routing, and fluid client state. |
 | **Styling & Design** | Tailwind CSS, Lucide Icons | Dark-mode interface, glassmorphism, glowing accents, and micro-animations. |
 | **Code Editor** | Monaco Editor (`@monaco-editor/react`) | In-browser syntax highlighting, multiple themes (`synapse`, `midnight`, `cyberpunk`), and split-pane resizable layouts. |
 | **Backend API Gateway**| Node.js, Express 5, TypeScript | RESTful route orchestration, Zod schema validation, and middleware security pipelines. |
 | **Real-Time WebSockets**| Socket.io 4.8+ | Low-latency bidirectional event pipelines for 1v1 arenas and live voice interviews. |
 | **Database & ORM** | PostgreSQL 16+, Prisma ORM 7 (`@prisma/adapter-pg`) | Relational persistence, connection pooling, and partial/composite index optimization. |
-| **Sandboxing Engine** | Docker (Python 3.11, GCC 13, OpenJDK 17, Node 20) | Isolated OS micro-containers (`--network none`, 256MB RAM) for secure remote code execution. |
+| **Sandboxing Engine** | Docker (Python 3.11, GCC 11, OpenJDK 17, Node 20) | Isolated OS micro-containers (`--network none`, 256MB RAM) for secure remote code execution. |
 | **AI Intelligence** | Google GenAI SDK (`@google/genai`), Gemini 2.5 Flash | Tiered hints, failure diagnosis, Big-O complexity, AI refereeing, and voice dialogue. |
 | **Cloud Deployment** | AWS RDS, AWS EC2 (`m7i-flex.large`), PM2 | Production managed PostgreSQL and 24/7 daemonized backend server. |
 
