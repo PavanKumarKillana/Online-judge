@@ -10,7 +10,7 @@ SynapseJudge is engineered using a decoupled, **N-Tier Layered Architecture** wi
 
 ```mermaid
 flowchart TB
-    subgraph ClientLayer ["Client Workspace (Next.js 14+ App Router)"]
+    subgraph ClientLayer ["Client Workspace (Next.js App Router)"]
         UI["Monaco Editor Workspace"]
         ArenaUI["1v1 Code Wars Arena (/arena)"]
         InterviewUI["AI Voice Interview Studio (/interview)"]
