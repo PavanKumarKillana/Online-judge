@@ -11,9 +11,11 @@ SynapseJudge uses separate environment files for the backend and frontend. Start
 | `DATABASE_URL` | PostgreSQL connection string | `postgresql://USER:PASSWORD@localhost:5432/online_judge_db` |
 | `JWT_SECRET` | Secret used to sign session tokens | Use a long random value; do not reuse the example placeholder. |
 | `GEMINI_API_KEY` | Credential for Google GenAI features | Obtain a key from your Google AI developer account. |
-| `CLIENT_URL` | Frontend origin used by the backend configuration | `http://localhost:3000` |
+| `CLIENT_URL` | Exact frontend origin allowed by backend CORS | `http://localhost:3000` |
 
 The backend validates `NODE_ENV`, `PORT`, `DATABASE_URL`, and `JWT_SECRET` during startup. AI functionality also requires a valid `GEMINI_API_KEY`.
+
+CORS accepts requests without an `Origin` header and browser requests from `http://localhost:3000`, `http://127.0.0.1:3000`, or the exact origin configured in `CLIENT_URL`. Set `CLIENT_URL` to the frontend origin only (scheme, host, and optional port); do not include an API path. Other browser origins are rejected.
 
 ## Frontend: `frontend/.env.local`
 
