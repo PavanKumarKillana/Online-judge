@@ -233,6 +233,12 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 📚 Detailed Documentation Directory
 - [REST & WebSocket API Reference](docs/api.md)
+- [Environment Configuration](docs/configuration.md)
+- [Local Development Troubleshooting](docs/troubleshooting.md)
+- [Contributor Guide](CONTRIBUTING.md)
+- [Security Policy](SECURITY.md)
+- [Support Guidelines](SUPPORT.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
 - [System Architecture & UML Diagrams](docs/architecture.md)
 - [Database Schema & ER Diagrams](docs/database.md)
 - [Engineering Roadmap](docs/roadmap.md)
