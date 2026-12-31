@@ -21,3 +21,16 @@ test("does not ignore meaningful differences inside a line", () => {
 test("does not treat different values as equal", () => {
   assert.equal(OutputMatcher.match("10", "11"), false);
 });
+
+
+test("preserves meaningful leading spaces within a line", () => {
+  assert.equal(OutputMatcher.match("  value", "value"), false);
+});
+
+test("treats two empty outputs as equal", () => {
+  assert.equal(OutputMatcher.match("", ""), true);
+});
+
+test("preserves case-sensitive output comparison", () => {
+  assert.equal(OutputMatcher.match("Accepted", "accepted"), false);
+});
