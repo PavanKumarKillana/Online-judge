@@ -199,25 +199,19 @@ All subsystems and features are audited and verified via automated test suites:
 
 ### 2. Clone & Environment Setup
 ```bash
-git clone https://github.com/bharadwaj0077/AI-Online-Judge.git
-cd AI-Online-Judge
+git clone https://github.com/PavanKumarKillana/Online-judge.git
+cd Online-judge
 ```
 
-Create `backend/.env`:
-```env
-PORT=5000
-DATABASE_URL="postgresql://postgres:password@localhost:5432/online_judge_db"
-JWT_SECRET="your-super-secure-jwt-secret-key-at-least-32-chars"
-GEMINI_API_KEY="your-gemini-api-key"
-NODE_ENV="development"
+Copy the example files and replace the placeholders with your local configuration:
+```bash
+cp backend/.env.example backend/.env
+cp frontend/.env.example frontend/.env.local
 ```
 
-Create `frontend/.env.local`:
-```env
-NEXT_PUBLIC_API_URL="http://localhost:5000/api/v1"
-```
+Set a valid PostgreSQL `DATABASE_URL`, a long random `JWT_SECRET`, and your Gemini API key in `backend/.env`. The frontend example points to the local API and Socket.io server. Do not commit real environment files or credentials.
 
-### 3. Database Initialization & Seeding
+### 3. Database Initialization
 ```bash
 cd backend
 npm install
@@ -234,6 +228,8 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ---
+
+**Testing note:** The backend package currently has a placeholder `npm test` script; it is not a passing test suite. Use the project-specific verification scripts where applicable and report the checks you actually ran.
 
 ## 📚 Detailed Documentation Directory
 - [REST & WebSocket API Reference](docs/api.md)
