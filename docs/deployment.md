@@ -122,8 +122,8 @@ docker run -d \
 
 2. Clone your repository onto the EC2 server:
    ```bash
-   git clone https://github.com/bharadwaj0077/AI-Online-Judge.git
-   cd AI-Online-Judge
+   git clone https://github.com/PavanKumarKillana/Online-judge.git
+   cd Online-judge
    ```
 
 3. Run the automated provisioning script included in the repo:
