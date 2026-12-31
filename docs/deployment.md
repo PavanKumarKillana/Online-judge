@@ -178,7 +178,7 @@ NEXT_PUBLIC_SOCKET_URL=""
 ### Step 5: Database Migration & Seeding
 ```bash
 cd backend
-npm install
+npm ci
 npx prisma db push
 npx prisma db seed
 cd ..
